@@ -36,13 +36,13 @@ Durante el desarrollo del proyecto integrador se presentarán errores de sintaxi
 
 ## 5. Estrategia de investigación para el problema hipotético (Paso 6)
 
-**Situación analizada:** El programa `dispositivos.py`, desarrollado en la Práctica 3, muestra correctamente la información de R1 y R2, pero al intentar buscar un dispositivo por su nombre, el programa no identifica el equipo solicitado[cite: 1].
+Situación analizada: El programa `dispositivos.py`, desarrollado en la Práctica 3, muestra correctamente la información de R1 y R2, pero al intentar buscar un dispositivo por su nombre, el programa no identifica el equipo solicitado[cite: 1].
 
 | Elemento | Respuesta del equipo |
 | :--- | :--- |
-| **Problema identificado** | El algoritmo de búsqueda no coincide con el valor ingresado por el usuario, posiblemente por discrepancias de formato (mayúsculas/minúsculas), espacios en blanco adicionales (`\n` o espacios) o un acceso incorrecto a las claves del diccionario[cite: 1]. |
+| Problema identificado | El algoritmo de búsqueda no coincide con el valor ingresado por el usuario, posiblemente por discrepancias de formato (mayúsculas/minúsculas), espacios en blanco adicionales (`\n` o espacios) o un acceso incorrecto a las claves del diccionario[cite: 1]. |
 | **Palabras clave para realizar la búsqueda** | `python buscar elemento en lista de diccionarios por clave`, `python string lower strip comparacion cadenas`, `python find dict in list by key value`[cite: 1]. |
-| **Documentación o comunidad que consultarían primero** | Documentación oficial de Python (métodos de cadenas `str.lower()`, `str.strip()` y tutorial de diccionarios)[cite: 1]. Como segunda opción, Stack Overflow en español para ver patrones comunes de iteración[cite: 1]. |
+| **Documentación o comunidad que consultarían primero** | Documentación oficial de Python (métodos de cadenas `str.lower()`, `str.strip()` y tutorial de diccionarios)[cite: 1]. Como segunda opción, Stack Overflow en español para ver patrones comunes de iteración[cite: 1]. |kkevidencia-05-estrategia
 | **Información que revisarían en el código** | 1. Cómo se captura la entrada del usuario (`input()`)[cite: 1].<br>2. Si se aplica normalización a las cadenas (`.strip()` y `.lower()`)[cite: 1].<br>3. La condición del ciclo `for` o `if` que compara el nombre (`if disp['nombre'] == busqueda`)[cite: 1].<br>4. Si la clave utilizada coincide exactamente con la definida en la estructura de datos[cite: 1]. |
 | **Tipo de ejemplo o solución que buscarían** | Un bloque de código simple que itere sobre una lista de diccionarios con un ciclo `for` y una estructura condicional que normalice ambas cadenas antes de compararlas[cite: 1]. |
 | **Cómo comprobarían que la solución funciona** | Realizando pruebas con diferentes entradas: ingresando el nombre en minúsculas (`r1`), en mayúsculas (`R1`), con espacios accidentales (` R1 `) y probando un nombre inexistente (`R3`) para verificar que el mensaje de error o aviso responda correctamente[cite: 1]. |
