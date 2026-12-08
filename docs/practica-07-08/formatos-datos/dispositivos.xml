@@ -1,0 +1,9 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<dispositivo>
+    <id>1</id>
+    <nombre>Router-R1</nombre>
+    <tipo>Router</tipo>
+    <ip>192.168.1.1</ip>
+    <estado>Activo</estado>
+</dispositivo>
